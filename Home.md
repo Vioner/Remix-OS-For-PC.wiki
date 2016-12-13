@@ -158,7 +158,9 @@ If it's a feature request, be sure to argument why it should be incorporated int
 
 ***
 
-# <a name="getting-log-files">Getting log files - currently [Remix OS for PC] only (versions 3.0.207 and newer)</a>
+# <a name="getting-log-files">Getting log files</a>
+
+ &#x1F534; **Currently this section is for [Remix OS for PC] product only and will work for versions 3.0.207 or newer**
 
 Logs are text files consisting of errors, hardware and software info - all the information very useful in debugging and troubleshooting. **It's essential that you include them in your issues.**
 
