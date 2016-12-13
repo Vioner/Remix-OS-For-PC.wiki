@@ -1,13 +1,18 @@
-## <a name="home">Welcome to the **Remix-OS-For-PC** wiki!</a>
+<h2><a name="about-purpose">Remix-OS-Support repository - Feedback system & Troubleshooting center</a></h2>
+### &#x1F4D8;Repo is made for both casual and technical users!
+Here you can report issues related to all Remix OS products such as: 
+* Remix OS for PC, 
+* Remix OS Player, 
+* Remix Mini, 
+* Remix Ultratablet, 
+* Remix IO/+ 
+* and more...
 
-### <a name="about-purpose">Remix-OS-For-PC repository = feedback system & troubleshooting center</a>
-### Repo is made for both casual and technical users!
-If you have any problems with Remix OS for PC or want to suggest patches, help other users, add feature requests etc. - this is the perfect place for you!
-
-
-We want to provide a great **feedback system** with all issues being **public** and free to comment by all registered GitHub users. 
+We want to provide a great **feedback system** with all issues being **public** and free to comment by all registered GitHub users.
 
 Our moderators are taking care of keeping the Issues tab clutter free and the engineers review most important or most popular issues on a regular basis.
+***
+
 
 ## <a name="issues">Repository core - Issues tab</a>
 [![Issues tab image](http://i.imgur.com/KutsFKe.png)](http://i.imgur.com/KutsFKe.png)
@@ -58,11 +63,11 @@ It's a very useful tool for determining most popular and important issues. **Be 
 
 ***
 
-## <a name="issues-commenting-reacting">Commenting and upvoting (reacting)</a>
+## &#x1F534;<a name="issues-commenting-reacting">Commenting and upvoting (reacting)</a>
 
-If you want to share your thoughts on the issue or "sign up" under it - add a comment or a reaction.
+If you want to share your thoughts on an issue or "sign" under it - add a comment or a reaction.
 
-This will give the issue better recognition and potential higher priority over other issues.
+**This will give the issue better recognition and potential higher priority over other issues.**
 
 ![Add comment reaction](http://i.imgur.com/OvZrCf9.png)
 
@@ -86,39 +91,39 @@ This will give the issue better recognition and potential higher priority over o
 
   * **[Issues list](https://github.com/JideTechnology/Remix-OS-For-PC/issues?q=)** - Search both open & closed issues
 
-  * **[Remix OS for PC XDA official forum](http://forum.xda-developers.com/remix/remix-os)**
+  * **[Product dedicated XDA Forum](http://forum.xda-developers.com/remix)**
 
   * **[Help Center](http://support.jide.com)** - The official Jide Support page
 
   * **[Google](http://google.com)**
 
 
-3. **Haven't found anything? Okay, let's [**add a new issue**](https://github.com/JideTechnology/Remix-OS-For-PC/issues/new) - please follow below schemes and rules.**
+3. **Haven't found anything? Okay, let's [**add a new issue**](https://github.com/JideTechnology/Remix-OS-For-PC/issues/new) - please follow these schemes and rules:**
 
 ## <a name="issues-adding-title">Issue title</a>
 
   Be specific and substantive, a good title is one step towards getting attention.
 
-  **ALWAYS start your title with the Remix OS for PC version**
+  **&#x1F534;ALWAYS start your title with the [Product] tag and [System version] tag**
 
-  **For hardware related issues, ALWAYS add system architecture (32bit or 64bit), device brand and model.**
+  **&#x1F534;For Remix OS for PC hardware related issues, ALWAYS add system architecture tag [32bit] or [64bit], device brand and model.**
 
   **Examples:**
-  * [3.0.206][32bit] Asus T100TA - using microphone freezes and breaks the system
-  * [3.0.205] Autorotation feature
-  * [3.0.205] Apps sorting in the app drawer
+  * [Remix OS for PC][3.0.206][32bit] Asus T100TA - using microphone freezes and breaks the system
+  * [Remix OS for PC][3.0.205] Autorotation feature
+  * [Remix OS for PC][3.0.205] Apps sorting in the app drawer
 
 ## <a name="issues-adding-comment">Issue comment</a>
 
 Please describe the issue in detail. Be sure to include:
-- Hardware info if it's relevant (or logs)
+- Hardware info if it's relevant (or logs) (mostly needed for Remix OS for PC)
 - What happened - what's wrong
 - Steps to reproduce the problem 
 - What you think the correct behaviour should be.
 - **Attach logs - check section [Grabbing log files](#getting-log-files)**
 - [Attach videos, images or other files you think may be useful](https://help.github.com/articles/file-attachments-on-issues-and-pull-requests/)
 
-These articles on bug reporting may be of use:
+These articles on bug reporting may be useful:
 - [Greenend.org](http://www.chiark.greenend.org.uk/~sgtatham/bugs.html)
 - [Mozilla.org](https://developer.mozilla.org/en-US/docs/Mozilla/QA/Bug_writing_guidelines)
 
@@ -129,17 +134,17 @@ These articles on bug reporting may be of use:
 ### <a name="issues-examples-software">Software issues - _apps, graphical interface, desktop UI etc:_</a>
 
 **Example:**
-*  **Title:** [3.0.205][64bit] Taskbar dissapears on its own
+*  **Title:** [Remix OS for PC][3.0.205][64bit] Taskbar dissapears on its own
 
    **Comment:** Shortly after booting the system up, the taskbar dissapears and doesn't come back. I have the autohide feature disabled. I've attached the logfiles for you. Please help.
 
 
 ### <a name="issues-adding-examples-hardware">Hardware issues - _peripherals (WiFi, Ethernet etc), booting etc:_</a>
-- Obligatorily add hardware info (brand and model of the device and the described peripheral)
-- **Remember to attach the logs! read [Getting log files](#getting-log-files)**
+- If related to Remix OS for PC then adding hardware info is MANDATORY (brand and model of the device and the problematic peripheral)
+- **Remember to attach the logs. Read [Getting log files](#getting-log-files)**
 
 **Example:**
-* **Title:** [3.0.205][64bit] Brand Model AB123 - Bluetooth doesn't work
+* **Title:** [Remix OS for PC][3.0.205][64bit] Brand Model AB123 - Bluetooth doesn't work
   
  **Comment:** I've tried enabling Bluetooth, but it won't work. I've attached logs for you. Please help.
 
@@ -147,13 +152,13 @@ These articles on bug reporting may be of use:
 If it's a feature request, be sure to argument why it should be incorporated into the system.
 
 **Example:**
-* **Title:** [3.0.205] Dark theme 
+* **Title:** [Remix OS for PC][3.0.205] Dark theme 
   
  **Comment:** Please add a dark theme to the system - for the notification center, taskbar, start menu, settings etc. Lots of users prefer dark over light/bright, we'd love to get that theme. Thanks
 
 ***
 
-# <a name="getting-log-files">Getting log files (works for versions 3.0.207 and newer)</a>
+# <a name="getting-log-files">Getting log files - currently [Remix OS for PC] only (versions 3.0.207 and newer)</a>
 
 Logs are text files consisting of errors, hardware and software info - all the information very useful in debugging and troubleshooting. **It's essential that you include them in your issues.**
 
