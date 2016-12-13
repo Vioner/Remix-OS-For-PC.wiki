@@ -1,4 +1,4 @@
-<h2><a name="about-purpose">Remix-OS-Support repository - Feedback system & Troubleshooting center</a></h2>
+<h2><a name="about-purpose">Remix-OS-Support - Feedback system & Troubleshooting center</a></h2>
 ### &#x1F4D8;Repo is made for both casual and technical users!
 Here you can report issues related to all Remix OS products such as: 
 * Remix OS for PC, 
